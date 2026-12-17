@@ -1,4 +1,4 @@
-Welcome to the day1 wiki!
+
 CyberShield – Cybersecurity Awareness and Threat Detection System
 
 Welcome to the official documentation of CyberShield.
